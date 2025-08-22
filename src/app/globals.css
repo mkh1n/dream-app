@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "./new/new-record.css";
+@import "./home.css";
+@import "./layout.css";
+@import "./history/history.css";
+
+:root {
+  --background: #1f112a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  color: var(--text-color);
+  padding: 0;
+}
+.main-content{
+  z-index: 1;
+}

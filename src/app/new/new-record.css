@@ -1,0 +1,356 @@
+:root {
+  --primary-color: #8B5CF6;
+  --primary-light: #A78BFA;
+  --primary-dark: #7C3AED;
+  --secondary-color: #D8B4FE;
+  --background-color: #FAF5FF;
+  --text-color: #1F2937;
+  --card-bg: #FFFFFF;
+  --shadow: 0 10px 25px rgba(139, 92, 246, 0.15);
+  --border-radius: 20px;
+  --success-color: #10B981;
+}
+.main-section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.dream-form-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dream-form {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  padding: 30px;
+  box-shadow: var(--shadow);
+  width: 100%;
+  max-width: 800px;   
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+
+.form-header {
+  text-align: center;
+  position: relative;
+}
+
+.form-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(139, 92, 246, 0.2);
+}
+
+.form-subtitle {
+  color: var(--text-color);
+  opacity: 0.8;
+  font-size: 1rem;
+}
+
+.section-title{
+  color: var(--primary-color);
+    text-shadow: 2px 2px 4px rgba(139, 92, 246, .2);
+    margin-bottom: 18px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+/* Стили для тегов */
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.tag-button, .tag-input {
+  padding: 12px 20px;
+  border: 2px solid var(--secondary-color);
+  border-radius: 25px;
+  background: transparent;
+  color: var(--text-color);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.custom-tag-input{
+  display: flex;
+  align-items: center;}
+
+.tag-input{
+  cursor: text;
+  width: 120px;
+}
+
+.tag-input:hover{
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+  transform: scale(1.01);
+  transition: transform 0.3s ease;
+}
+.tag-button:hover {
+  background: rgba(139, 92, 246, 0.1);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+} 
+.bi-plus{
+  height: 30px;
+    width: 30px;
+    cursor: pointer;
+    color: var(--primary-color);
+    transition: 0.3s;
+}
+.bi-plus:hover {
+  color: var(--primary-dark);
+  transform: scale(1.1);
+  text-shadow: 0 2px 8px rgba(139, 92, 246, 0.2);
+}
+.tag-button.selected::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: left 0.5s ease;
+}
+
+.tag-button:hover::before {
+  left: 100%;
+}
+
+.tag-button.selected {
+  background: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(139, 92, 246, 0.3);
+}
+
+/* Стили для настроения */
+.mood-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.mood-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  border: 2px solid rgba(139, 92, 246, 0.2);
+  border-radius: var(--border-radius);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 80px;
+}
+
+.mood-button:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.mood-button.selected {
+  border-color: var(--primary-color);
+  background: rgba(139, 92, 246, 0.1);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.mood-color {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mood-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+/* Стили для текстовой области */
+.dream-textarea {
+  width: 100%;
+  min-height: 150px;
+  padding: 15px;
+  border: 2px solid rgba(139, 92, 246, 0.2);
+  border-radius: var(--border-radius);
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--text-color);
+  font-size: 1rem;
+  resize: vertical;
+  transition: all 0.3s ease;
+}
+
+.dream-title-input {
+  border: 2px solid rgba(139, 92, 246, 0.2);
+  padding: 15px;
+  width: 100%;
+  border-radius: var(--border-radius);
+  background: rgba(255, 255, 255, 0.5);
+  transition: all .3s;
+}
+
+.dream-textarea:focus, .dream-title-input:focus, .tag-input:focus  {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+.dream-textarea::placeholder {
+  color: rgba(31, 41, 55, 0.5);
+}
+
+/* Индикаторы шагов */
+.step-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.step-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(139, 92, 246, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.step-dot.active {
+  background: var(--primary-color);
+  transform: scale(1.2);
+}
+
+.step-dot:hover {
+  background: var(--primary-light);
+}
+.submit-button-container{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.submit-button {
+  padding: 12px 20px;
+  max-width: 300px;
+  background: var(--success-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.submit-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: left 0.5s ease;
+}
+.submit-button:hover {
+  background: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+}
+.submit-button:hover::before {
+  left: 100%;
+}
+/* Анимации */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.step-content>div {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .dream-form {
+    padding: 20px;
+  }
+
+  .form-title {
+    font-size: 1.8rem;
+  }
+
+  .tags-container {
+    gap: 8px;
+  }
+
+  .tag-button {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+  .tag-input{
+    font-size: 0.9rem;
+  }
+
+  .mood-container {
+    gap: 10px;
+  }
+
+  .mood-button {
+    padding: 12px;
+    min-width: 70px;
+  }
+
+  .mood-color {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+/* Кастомные цвета для настроений */
+.mood-joy {
+  background: linear-gradient(135deg, #FBBF24, #F59E0B);
+}
+
+.mood-sadness {
+  background: linear-gradient(135deg, #60A5FA, #3B82F6);
+}
+
+.mood-fear {
+  background: linear-gradient(135deg, #F87171, #EF4444);
+}
+
+.mood-calm {
+  background: linear-gradient(135deg, #34D399, #10B981);
+}
+
+.mood-surprise {
+  background: linear-gradient(135deg, #A78BFA, #8B5CF6);
+}

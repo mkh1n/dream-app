@@ -1,0 +1,277 @@
+:root {
+    --primary-color: #7146d6;
+    --primary-light: #9e84eb;
+    --primary-dark: #6331ba;
+    --secondary-color: #b491da;
+    --background-color: #FAF5FF;
+    --text-color: #1F2937;
+    --card-bg: #FFFFFF;
+    --shadow: 0 10px 25px rgba(139, 92, 246, 0.15);
+    --border-radius: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Приветствие */
+.greeting {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px rgba(139, 92, 246, 0.1);
+}
+
+/* Основной контент */
+.content {
+    gap: 30px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    align-items: center;
+    height: 310px;
+}
+
+/* Блок со страйком */
+.strike-card {
+    text-align: center;
+
+}
+
+.strike-count {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-shadow: 0 0 28px #bb00ffab;
+}
+
+.strike-icon {
+    width: 40px;
+    height: 40px;
+    filter: drop-shadow(0 2px 4px rgba(139, 92, 246, 0.3));
+}
+
+.strike-label {
+    font-size: 1rem;
+    color: var(--text-color);
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+.random-fact-block {
+   background: #a2a2a27a;
+    color: #ffff;
+    padding: 20px;
+    border: 1px #fff solid;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+    filter: drop-shadow(0 0 20px rgba(139, 92, 246, .7));
+}
+.fact-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: white;
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.fact-text{
+    font-size: 1rem;
+    color: white;
+    line-height: 1.5;
+}
+.fact-icon{
+    height: 30px;
+    width: 30px;
+    margin-right: 10px;
+}
+.new-desktop-icon{
+    height: 30px;
+    width: 30px;
+    filter: invert(1);
+}
+/* Блок с луной и датой */
+.moon-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.moon-container {
+    position: relative;
+    width: 100%;
+}
+
+.moon-image {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 20px rgba(139, 92, 246, 0.7));
+}
+
+.date-display {
+    background: var(--primary-color);
+    color: #fff;
+    border-radius: 35px;
+    box-shadow: var(--shadow);
+    z-index: 2;
+    padding: 18px 22px;
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 1;
+    position: absolute;
+    top: 50%;
+    left: -35px;
+    transform: translateY(-50%);
+
+}
+
+.new-record-block {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+
+/* Блок истории */
+.history-section {
+}
+
+.history-title {
+    color: white;
+    margin-left: 6px;
+    margin-bottom: 14px;
+    font-size: 1rem;
+    font-weight: 400;
+    text-decoration: underline;
+}
+
+.last-record {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-light) 100%);
+    border-radius: var(--border-radius);
+    padding: 25px;
+    box-shadow: var(--shadow);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    box-shadow: var(--shadow);
+
+}
+
+.record-date {
+    font-size: 0.9rem;
+    color: var(--primary-dark);
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.record-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
+
+.record-description {
+    color: var(--text-color);
+    line-height: 1.6;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.see-more {
+    color: var(--primary-dark);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.see-more:hover {
+    color: var(--primary-color);
+    transform: translateX(5px);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .content{
+    height: 490px;
+    flex-direction: column-reverse;
+
+;
+    }
+    .new-record-block{
+        display: none;
+    }
+    .content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .moon-container {
+        width: 100%;
+    }
+
+    .date-display {
+        position: absolute;
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: none;
+        color: white;
+        padding: 0;
+        border-radius: var(--border-radius);
+        font-size: 2rem;
+        font-weight: 600;
+        box-shadow: none;
+        z-index: 2;
+        line-height: 0.87;
+    }
+
+    .greeting {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0;
+    }
+
+    .greeting {
+        font-size: 1.8rem;
+    }
+
+    .strike-count {
+        font-size: 2rem;
+    }
+
+    .date-display {
+        font-size: 3rem;
+
+    }
+
+    .moon-image {
+        position: relative;
+        left: 130px;
+    }
+
+    .moon-container {
+        display: flex;
+    }
+}

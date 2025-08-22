@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "eng": "Everyone dreams.",
+    "rus": "Каждый человек видит сны."
+  },
+  {
+    "id": 2,
+    "eng": "You can't read or tell time in dreams.",
+    "rus": "Во сне невозможно читать или определять время."
+  },
+  {
+    "id": 3,
+    "eng": "Blind people also dream.",
+    "rus": "Слепые люди тоже видят сны."
+  },
+  {
+    "id": 4,
+    "eng": "We often forget 90% of our dreams.",
+    "rus": "Мы часто забываем 90% наших снов."
+  },
+  {
+    "id": 5,
+    "eng": "Not all dreams are in color.",
+    "rus": "Не все сны цветные."
+  },
+  {
+    "id": 6,
+    "eng": "Dreams are symbolic, not literal.",
+    "rus": "Сны символичны, а не буквальны."
+  },
+  {
+    "id": 7,
+    "eng": "Dreaming helps us process emotions.",
+    "rus": "Сны помогают нам обрабатывать эмоции."
+  },
+  {
+    "id": 8,
+    "eng": "The average person has 4-6 dreams per night.",
+    "rus": "В среднем человек видит 4-6 снов за ночь."
+  },
+  {
+    "id": 9,
+    "eng": "Animals also dream.",
+    "rus": "Животные тоже видят сны."
+  },
+  {
+    "id": 10,
+    "eng": "Lucid dreaming is controlling your dreams.",
+    "rus": "Осознанный сон — это когда вы управляете своими сновидениями."
+  },
+  {
+    "id": 11,
+    "eng": "Recurring dreams often point to unresolved issues.",
+    "rus": "Повторяющиеся сны часто указывают на нерешенные проблемы."
+  },
+  {
+    "id": 12,
+    "eng": "Falling in a dream symbolizes a loss of control.",
+    "rus": "Падение во сне символизирует потерю контроля."
+  },
+  {
+    "id": 13,
+    "eng": "Being chased means you're avoiding a problem.",
+    "rus": "Погоня означает, что вы избегаете проблемы."
+  },
+  {
+    "id": 14,
+    "eng": "Teeth falling out is linked to anxiety.",
+    "rus": "Выпадение зубов связано с тревогой."
+  },
+  {
+    "id": 15,
+    "eng": "Being naked in a dream reflects vulnerability.",
+    "rus": "Быть обнаженным во сне отражает уязвимость."
+  },
+  {
+    "id": 16,
+    "eng": "Dreams can predict illness before symptoms appear.",
+    "rus": "Сны могут предсказывать болезнь до появления симптомов."
+  },
+  {
+    "id": 17,
+    "eng": "Men and women dream differently.",
+    "rus": "Мужчины и женщины видят разные сны."
+  },
+  {
+    "id": 18,
+    "eng": "Flying in a dream represents freedom.",
+    "rus": "Полет во сне олицетворяет свободу."
+  },
+  {
+    "id": 19,
+    "eng": "Water in dreams symbolizes emotions.",
+    "rus": "Вода во сне символизирует эмоции."
+  },
+  {
+    "id": 20,
+    "eng": "Snakes are often associated with hidden fears or wisdom.",
+    "rus": "Змеи часто ассоциируются со скрытыми страхами или мудростью."
+  },
+  {
+    "id": 21,
+    "eng": "Dreaming of death usually means a new beginning.",
+    "rus": "Сон о смерти обычно означает новое начало."
+  },
+  {
+    "id": 22,
+    "eng": "The dream state is crucial for memory consolidation.",
+    "rus": "Сновидения важны для закрепления памяти."
+  },
+  {
+    "id": 23,
+    "eng": "Nightmares are more common in children.",
+    "rus": "Кошмары чаще встречаются у детей."
+  },
+  {
+    "id": 24,
+    "eng": "Stress is a major cause of bad dreams.",
+    "rus": "Стресс — основная причина плохих снов."
+  },
+  {
+    "id": 25,
+    "eng": "You can't sneeze or cough in dreams.",
+    "rus": "Во сне нельзя чихать или кашлять."
+  },
+  {
+    "id": 26,
+    "eng": "Dreaming of an ex doesn't mean you want them back.",
+    "rus": "Сон о бывшем не означает, что вы хотите его вернуть."
+  },
+  {
+    "id": 27,
+    "eng": "A baby in a dream can symbolize a new idea.",
+    "rus": "Ребенок во сне может символизировать новую идею."
+  },
+  {
+    "id": 28,
+    "eng": "Being late in a dream suggests you feel unprepared.",
+    "rus": "Опоздание во сне говорит о чувстве неподготовленности."
+  },
+  {
+    "id": 29,
+    "eng": "A car in a dream can represent your life's journey.",
+    "rus": "Машина во сне может символизировать ваш жизненный путь."
+  },
+  {
+    "id": 30,
+    "eng": "Fire can symbolize passion, anger, or destruction.",
+    "rus": "Огонь может символизировать страсть, гнев или разрушение."
+  },
+  {
+    "id": 31,
+    "eng": "An old house represents your past self.",
+    "rus": "Старый дом олицетворяет ваше прошлое «я»."
+  },
+  {
+    "id": 32,
+    "eng": "A pet in a dream can mean you're feeling lonely.",
+    "rus": "Домашний питомец во сне может означать, что вам не хватает общения."
+  },
+  {
+    "id": 33,
+    "eng": "You are paralyzed during REM sleep.",
+    "rus": "Вы парализованы во время фазы быстрого сна."
+  },
+  {
+    "id": 34,
+    "eng": "Dream incubation is a way to influence your dreams.",
+    "rus": "Инкубация снов — это способ влиять на свои сновидения."
+  },
+  {
+    "id": 35,
+    "eng": "Waking up during REM sleep helps you remember dreams.",
+    "rus": "Пробуждение во время фазы быстрого сна помогает запомнить сны."
+  },
+  {
+    "id": 36,
+    "eng": "Sleepwalking happens during non-REM sleep.",
+    "rus": "Лунатизм происходит во время фазы медленного сна."
+  },
+  {
+    "id": 37,
+    "eng": "The average person spends about 6 years of their life dreaming.",
+    "rus": "В среднем человек тратит около 6 лет своей жизни на сновидения."
+  },
+  {
+    "id": 38,
+    "eng": "Dreams are more vivid during REM sleep.",
+    "rus": "Сны наиболее яркие во время фазы быстрого сна."
+  },
+  {
+    "id": 39,
+    "eng": "Some people experience Sleep Paralysis.",
+    "rus": "Некоторые люди переживают сонный паралич."
+  },
+  {
+    "id": 40,
+    "eng": "External stimuli can influence dreams.",
+    "rus": "Внешние стимулы могут влиять на сны."
+  },
+  {
+    "id": 41,
+    "eng": "The 'dream within a dream' is a common experience.",
+    "rus": "«Сон во сне» — это распространенный опыт."
+  },
+  {
+    "id": 42,
+    "eng": "Jung's analysis focuses on collective symbols.",
+    "rus": "Анализ по Юнгу сосредоточен на коллективных символах."
+  },
+  {
+    "id": 43,
+    "eng": "Freud called dreams 'a royal road to the unconscious.'",
+    "rus": "Фрейд называл сны «царской дорогой в бессознательное»."
+  },
+  {
+    "id": 44,
+    "eng": "Dream dictionaries are not always accurate.",
+    "rus": "Сонники не всегда точны."
+  },
+  {
+    "id": 45,
+    "eng": "We process traumatic events through dreaming.",
+    "rus": "Мы обрабатываем травматические события через сны."
+  },
+  {
+    "id": 46,
+    "eng": "A storm can reflect emotional turmoil.",
+    "rus": "Шторм может отражать эмоциональные потрясения."
+  },
+  {
+    "id": 47,
+    "eng": "Being lost can indicate uncertainty in your life.",
+    "rus": "Быть потерянным может указывать на неопределенность в жизни."
+  },
+  {
+    "id": 48,
+    "eng": "A wedding can symbolize a new commitment.",
+    "rus": "Свадьба может символизировать новое обязательство."
+  },
+  {
+    "id": 49,
+    "eng": "Money in a dream can relate to self-worth.",
+    "rus": "Деньги во сне могут быть связаны с самооценкой."
+  },
+  {
+    "id": 50,
+    "eng": "The feeling of deja vu is sometimes linked to dreams.",
+    "rus": "Чувство дежавю иногда связывают со сновидениями."
+  },
+  {
+    "id": 51,
+    "eng": "Nightmares often stem from fear and stress.",
+    "rus": "Кошмары часто исходят из страха и стресса."
+  },
+  {
+    "id": 52,
+    "eng": "Dreams can be a form of problem-solving.",
+    "rus": "Сны могут быть формой решения проблем."
+  },
+  {
+    "id": 53,
+    "eng": "You can't speak in your dreams.",
+    "rus": "Во сне невозможно говорить."
+  },
+  {
+    "id": 54,
+    "eng": "Dreams are largely controlled by the limbic system.",
+    "rus": "Сны в основном контролируются лимбической системой."
+  },
+  {
+    "id": 55,
+    "eng": "Falling and not hitting the ground is a classic dream.",
+    "rus": "Падение без удара о землю — это классический сон."
+  },
+  {
+    "id": 56,
+    "eng": "Dreaming about an exam can mean you're testing yourself.",
+    "rus": "Сон об экзамене может означать, что вы проверяете себя."
+  },
+  {
+    "id": 57,
+    "eng": "Being a superhero can represent hidden strengths.",
+    "rus": "Быть супергероем может олицетворять скрытые силы."
+  },
+  {
+    "id": 58,
+    "eng": "The feeling of deja vu is a cognitive bias.",
+    "rus": "Чувство дежавю — это когнитивное искажение."
+  },
+  {
+    "id": 59,
+    "eng": "Dreaming of a baby can symbolize vulnerability.",
+    "rus": "Сон о ребенке может символизировать уязвимость."
+  },
+  {
+    "id": 60,
+    "eng": "A fire engine can symbolize your need to address an issue.",
+    "rus": "Пожарная машина может символизировать вашу потребность решить проблему."
+  },
+  {
+    "id": 61,
+    "eng": "Houses in dreams represent the self.",
+    "rus": "Дома во сне олицетворяют личность."
+  },
+  {
+    "id": 62,
+    "eng": "The ocean can represent the unconscious mind.",
+    "rus": "Океан может олицетворять бессознательное."
+  },
+  {
+    "id": 63,
+    "eng": "Dreams of flying cars are a modern twist on an old theme.",
+    "rus": "Сны о летающих машинах — это современный взгляд на старую тему."
+  },
+  {
+    "id": 64,
+    "eng": "Dreams about death can be a form of grief processing.",
+    "rus": "Сны о смерти могут быть формой обработки горя."
+  },
+  {
+    "id": 65,
+    "eng": "Dreaming of a tsunami represents overwhelming emotions.",
+    "rus": "Сон о цунами олицетворяет подавляющие эмоции."
+  },
+  {
+    "id": 66,
+    "eng": "A house with many rooms can be different aspects of yourself.",
+    "rus": "Дом со множеством комнат может представлять разные аспекты вашей личности."
+  },
+  {
+    "id": 67,
+    "eng": "Dreaming of an empty house can mean you feel empty inside.",
+    "rus": "Сон о пустом доме может означать, что вы чувствуете внутреннюю пустоту."
+  },
+  {
+    "id": 68,
+    "eng": "The act of forgetting a dream can be a self-protective mechanism.",
+    "rus": "Забывание сна может быть защитным механизмом."
+  },
+  {
+    "id": 69,
+    "eng": "Dreams about being pregnant can be about creating something new.",
+    "rus": "Сны о беременности могут быть о создании чего-то нового."
+  },
+  {
+    "id": 70,
+    "eng": "Animals can be totems in dreams, representing a specific quality.",
+    "rus": "Животные могут быть тотемами во сне, олицетворяя определенное качество."
+  },
+  {
+    "id": 71,
+    "eng": "A car crash can represent a conflict in your life.",
+    "rus": "Автокатастрофа может олицетворять конфликт в вашей жизни."
+  },
+  {
+    "id": 72,
+    "eng": "Dreams are more vivid and memorable during REM sleep.",
+    "rus": "Сны более яркие и запоминающиеся во время быстрого сна."
+  },
+  {
+    "id": 73,
+    "eng": "Dreams can sometimes be inspired by books, movies, or TV.",
+    "rus": "Сны иногда могут быть навеяны книгами, фильмами или телевидением."
+  },
+  {
+    "id": 74,
+    "eng": "The moon often symbolizes feminine energy.",
+    "rus": "Луна часто символизирует женскую энергию."
+  },
+  {
+    "id": 75,
+    "eng": "The sun can symbolize masculine energy.",
+    "rus": "Солнце может символизировать мужскую энергию."
+  },
+  {
+    "id": 76,
+    "eng": "Getting lost in a forest can mean you're feeling directionless.",
+    "rus": "Заблудиться в лесу может означать, что вы чувствуете себя потерянным."
+  },
+  {
+    "id": 77,
+    "eng": "A flood can represent an emotional breakthrough.",
+    "rus": "Наводнение может олицетворять эмоциональный прорыв."
+  },
+  {
+    "id": 78,
+    "eng": "Dreams about food can be about nourishment for the soul.",
+    "rus": "Сны о еде могут быть о питании для души."
+  },
+  {
+    "id": 79,
+    "eng": "Losing a car can mean you feel a loss of control.",
+    "rus": "Потеря машины может означать, что вы чувствуете потерю контроля."
+  },
+  {
+    "id": 80,
+    "eng": "Dreaming of a tornado can represent chaotic change.",
+    "rus": "Сон о торнадо может символизировать хаотичные перемены."
+  },
+  {
+    "id": 81,
+    "eng": "Mirrors in dreams are often about self-reflection.",
+    "rus": "Зеркала во сне часто означают самоанализ."
+  },
+  {
+    "id": 82,
+    "eng": "Dreaming of a school can mean you're learning a life lesson.",
+    "rus": "Сон о школе может означать, что вы усваиваете жизненный урок."
+  },
+  {
+    "id": 83,
+    "eng": "A fire can represent a 'burning desire.'",
+    "rus": "Огонь может олицетворять «горящее желание»."
+  },
+  {
+    "id": 84,
+    "eng": "Dreaming of money being lost can be a fear of not being valued.",
+    "rus": "Сон о потере денег может быть страхом быть недооцененным."
+  },
+  {
+    "id": 85,
+    "eng": "Dreams are not always logical or coherent.",
+    "rus": "Сны не всегда логичны или последовательны."
+  },
+  {
+    "id": 86,
+    "eng": "An elevator in a dream can represent your progress in life.",
+    "rus": "Лифт во сне может олицетворять ваш жизненный прогресс."
+  },
+  {
+    "id": 87,
+    "eng": "The feeling of being stuck can show you feel trapped.",
+    "rus": "Чувство, что вы застряли, может показывать, что вы чувствуете себя в ловушке."
+  },
+  {
+    "id": 88,
+    "eng": "Dreams about being late are one of the most common themes.",
+    "rus": "Сны об опоздании — одна из самых распространенных тем."
+  },
+  {
+    "id": 89,
+    "eng": "The dream world is a parallel reality for your subconscious.",
+    "rus": "Мир сновидений — это параллельная реальность для вашего подсознания."
+  },
+  {
+    "id": 90,
+    "eng": "Dreaming of a dog can represent loyalty and protection.",
+    "rus": "Сон о собаке может символизировать верность и защиту."
+  },
+  {
+    "id": 91,
+    "eng": "A cat often symbolizes independence and intuition.",
+    "rus": "Кошка часто символизирует независимость и интуицию."
+  },
+  {
+    "id": 92,
+    "eng": "Dreaming of being trapped can be a metaphor for a life situation.",
+    "rus": "Сон о том, что вы в ловушке, может быть метафорой жизненной ситуации."
+  },
+  {
+    "id": 93,
+    "eng": "Dreams about ghosts or spirits can mean you're dealing with the past.",
+    "rus": "Сны о призраках или духах могут означать, что вы имеете дело с прошлым."
+  },
+  {
+    "id": 94,
+    "eng": "An airplane can represent your ambition or a new journey.",
+    "rus": "Самолет может символизировать ваши амбиции или новое путешествие."
+  },
+  {
+    "id": 95,
+    "eng": "Dreaming of a journey can be a metaphor for personal growth.",
+    "rus": "Сон о путешествии может быть метафорой личного роста."
+  },
+  {
+    "id": 96,
+    "eng": "A dark tunnel can represent a difficult period in your life.",
+    "rus": "Темный туннель может олицетворять трудный период в вашей жизни."
+  },
+  {
+    "id": 97,
+    "eng": "Dreams about being a child can be about innocence or nostalgia.",
+    "rus": "Сны о том, что вы ребенок, могут быть о невинности или ностальгии."
+  },
+  {
+    "id": 98,
+    "eng": "Dreaming of a phone can be about communication.",
+    "rus": "Сон о телефоне может быть о общении."
+  },
+  {
+    "id": 99,
+    "eng": "The feeling of flying can be an escape from a real-life situation.",
+    "rus": "Чувство полета может быть побегом от реальной жизненной ситуации."
+  },
+  {
+    "id": 100,
+    "eng": "The interpretation of dreams is highly personal.",
+    "rus": "Толкование снов очень индивидуально."
+  }
+]

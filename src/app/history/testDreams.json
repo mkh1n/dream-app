@@ -1,0 +1,213 @@
+{
+  "dreams": [
+    {
+      "id": "1",
+      "title": "Flying over mountains",
+      "description": "I was flying over beautiful snow-covered mountains, feeling completely free and weightless.",
+      "fullText": "I found myself soaring high above majestic snow-capped peaks. The air was crisp and clean, and I could feel the wind rushing past me. I had complete control over my flight, diving between valleys and rising above the highest summits. The feeling of absolute freedom was exhilarating.",
+      "tags": [
+        { "id": "flying", "name": "Flying", "color": "#3B82F6" },
+        { "id": "mountains", "name": "Mountains", "color": "#10B981" },
+        { "id": "freedom", "name": "Freedom", "color": "#8B5CF6" }
+      ],
+      "mood": {
+        "id": "happy",
+        "name": "Happy",
+        "color": "#F59E0B",
+        "bgColor": "#FEF3C7"
+      },
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "2",
+      "title": "Ocean depths exploration",
+      "description": "Swimming with colorful fish in the deep blue ocean, discovering hidden caves.",
+      "fullText": "I was breathing underwater effortlessly, exploring a vibrant coral reef. Schools of tropical fish surrounded me, their scales shimmering in the filtered sunlight. I discovered a hidden cave filled with glowing pearls and ancient shipwreck treasures. The water was warm and comforting.",
+      "tags": [
+        { "id": "ocean", "name": "Ocean", "color": "#06B6D4" },
+        { "id": "adventure", "name": "Adventure", "color": "#DC2626" },
+        { "id": "discovery", "name": "Discovery", "color": "#EA580C" }
+      ],
+      "mood": {
+        "id": "excited",
+        "name": "Excited",
+        "color": "#EC4899",
+        "bgColor": "#FCE7F3"
+      },
+      "createdAt": "2024-01-14T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "3",
+      "title": "Ancient library mystery",
+      "description": "Wandering through endless shelves of ancient books in a magical library.",
+      "fullText": "I found myself in a vast library with shelves reaching into the clouds. The books were alive, whispering secrets as I passed. I discovered a book that wrote itself as I read it, revealing prophecies about my future. The library had moving staircases and hidden passages.",
+      "tags": [
+        { "id": "books", "name": "Books", "color": "#78350F" },
+        { "id": "mystery", "name": "Mystery", "color": "#475569" },
+        { "id": "magic", "name": "Magic", "color": "#7C3AED" }
+      ],
+      "mood": {
+        "id": "curious",
+        "name": "Curious",
+        "color": "#6366F1",
+        "bgColor": "#EEF2FF"
+      },
+      "createdAt": "2024-01-13T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "4",
+      "title": "City of floating islands",
+      "description": "Exploring a city built on floating islands connected by rainbow bridges.",
+      "fullText": "I arrived in a city where islands floated in the sky, each with unique architecture. Rainbow bridges connected them, and people flew using colorful wings. I visited a marketplace where they sold clouds shaped like animals and drank rainbows from crystal glasses.",
+      "tags": [
+        { "id": "floating", "name": "Floating", "color": "#7DD3FC" },
+        { "id": "city", "name": "City", "color": "#64748B" },
+        { "id": "fantasy", "name": "Fantasy", "color": "#A855F7" }
+      ],
+      "mood": {
+        "id": "amazed",
+        "name": "Amazed",
+        "color": "#10B981",
+        "bgColor": "#D1FAE5"
+      },
+      "createdAt": "2024-01-12T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "5",
+      "title": "Talking with animals",
+      "description": "Having conversations with forest animals who shared wisdom about nature.",
+      "fullText": "I could understand and speak with all the forest animals. An old owl shared ancient wisdom, rabbits taught me about quick thinking, and deer showed me paths through the woods. They warned me about coming changes in the seasons and asked for help protecting their home.",
+      "tags": [
+        { "id": "animals", "name": "Animals", "color": "#65A30D" },
+        { "id": "nature", "name": "Nature", "color": "#16A34A" },
+        { "id": "wisdom", "name": "Wisdom", "color": "#CA8A04" }
+      ],
+      "mood": {
+        "id": "peaceful",
+        "name": "Peaceful",
+        "color": "#059669",
+        "bgColor": "#D1FAE5"
+      },
+      "createdAt": "2024-01-11T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "6",
+      "title": "Time travel adventure",
+      "description": "Traveling through different historical periods and meeting famous figures.",
+      "fullText": "I had a device that let me jump through time. I visited ancient Egypt during pyramid construction, had tea with Victorian inventors, and watched dinosaurs roam. Each era had its unique smells, sounds, and challenges. I had to be careful not to change history.",
+      "tags": [
+        { "id": "time-travel", "name": "Time Travel", "color": "#701A75" },
+        { "id": "history", "name": "History", "color": "#854D0E" },
+        { "id": "adventure", "name": "Adventure", "color": "#DC2626" }
+      ],
+      "mood": {
+        "id": "excited",
+        "name": "Excited",
+        "color": "#EC4899",
+        "bgColor": "#FCE7F3"
+      },
+      "createdAt": "2024-01-10T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "7",
+      "title": "Dance in the rainstorm",
+      "description": "Dancing barefoot in a warm summer rain that made flowers grow instantly.",
+      "fullText": "A warm summer rain started falling, and each drop made flowers bloom instantly. I danced barefoot in the puddles, and with each step, rainbows appeared. The rain smelled like jasmine and honey. People joined me, and we created patterns with our dance that told stories in the flowers.",
+      "tags": [
+        { "id": "rain", "name": "Rain", "color": "#0EA5E9" },
+        { "id": "dance", "name": "Dance", "color": "#DB2777" },
+        { "id": "nature", "name": "Nature", "color": "#16A34A" }
+      ],
+      "mood": {
+        "id": "joyful",
+        "name": "Joyful",
+        "color": "#F59E0B",
+        "bgColor": "#FEF3C7"
+      },
+      "createdAt": "2024-01-09T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "8",
+      "title": "Maze of mirrors",
+      "description": "Lost in an endless maze of mirrors that showed different versions of myself.",
+      "fullText": "I was trapped in a maze where every wall was a mirror. Each mirror showed a different version of me - older, younger, from parallel lives. Some versions gave advice, others tried to trick me. I had to learn which reflections to trust to find my way out.",
+      "tags": [
+        { "id": "mirrors", "name": "Mirrors", "color": "#94A3B8" },
+        { "id": "maze", "name": "Maze", "color": "#475569" },
+        { "id": "self-discovery", "name": "Self Discovery", "color": "#7C3AED" }
+      ],
+      "mood": {
+        "id": "confused",
+        "name": "Confused",
+        "color": "#6B7280",
+        "bgColor": "#F3F4F6"
+      },
+      "createdAt": "2024-01-08T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "9",
+      "title": "Culinary dream feast",
+      "description": "Cooking in a magical kitchen where ingredients floated and prepared themselves.",
+      "fullText": "I was in a kitchen where ingredients danced through the air. Vegetables chopped themselves, spices measured themselves perfectly, and pots stirred their contents. I cooked a feast that made people remember their happiest memories with each bite. The food glowed with magical energy.",
+      "tags": [
+        { "id": "food", "name": "Food", "color": "#C2410C" },
+        { "id": "magic", "name": "Magic", "color": "#7C3AED" },
+        { "id": "creativity", "name": "Creativity", "color": "#9333EA" }
+      ],
+      "mood": {
+        "id": "creative",
+        "name": "Creative",
+        "color": "#A855F7",
+        "bgColor": "#F3E8FF"
+      },
+      "createdAt": "2024-01-07T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "10",
+      "title": "Starlight conversation",
+      "description": "Sitting on a cliff under the stars that spoke in light patterns.",
+      "fullText": "I sat on a high cliff under a sky filled with unusually bright stars. The stars began to rearrange themselves into patterns that formed words and stories. They told me about the universe's secrets and my place in it. Each constellation had a different personality and wisdom to share.",
+      "tags": [
+        { "id": "stars", "name": "Stars", "color": "#EAB308" },
+        { "id": "night", "name": "Night", "color": "#1E40AF" },
+        { "id": "wisdom", "name": "Wisdom", "color": "#CA8A04" }
+      ],
+      "mood": {
+        "id": "inspired",
+        "name": "Inspired",
+        "color": "#6366F1",
+        "bgColor": "#EEF2FF"
+      },
+      "createdAt": "2024-01-06T00:00:00.000Z",
+      "userId": "user1"
+    },
+    {
+      "id": "11",
+      "title": "Glass butterfly forest",
+      "description": "Walking through a forest where butterflies had glass wings that reflected dreams.",
+      "fullText": "I discovered a hidden forest where every butterfly had delicate glass wings. Each wing reflected different dreams and memories when the light hit them. The butterflies landed on me and showed me glimpses of other people's dreams. The forest floor was covered in crystal flowers that chimed in the wind.",
+      "tags": [
+        { "id": "forest", "name": "Forest", "color": "#166534" },
+        { "id": "butterflies", "name": "Butterflies", "color": "#C026D3" },
+        { "id": "magic", "name": "Magic", "color": "#7C3AED" }
+      ],
+      "mood": {
+        "id": "peaceful",
+        "name": "Peaceful",
+        "color": "#059669",
+        "bgColor": "#D1FAE5"
+      },
+      "createdAt": "2024-01-05T00:00:00.000Z",
+      "userId": "user1"
+    }
+  ]
+}
